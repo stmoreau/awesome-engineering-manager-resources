@@ -187,6 +187,7 @@
 - [CTO Craft Con](https://conference.ctocraft.com/) - Conference focused on engineering leadership.
 - [DevOpsDays](https://devopsdays.org/) - Community-organized conferences worldwide with strong leadership content.
 - [StaffPlus](https://leaddev.com/staffplus) - By LeadDev, focused on staff+ engineers and technical leaders.
+- [ELC Conference](https://www.elc-conference.io/) - One-day engineering leadership conference in Prague (22 April 2027) for CTOs, VPs of Engineering and engineering managers. Talks, hands-on workshops and 1:1 mentoring.
 
 <p align="right">(<a href="#contents">back to top</a>)</p>
 
